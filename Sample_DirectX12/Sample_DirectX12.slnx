@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Sample_DirectX12/Sample_DirectX12.vcxproj" Id="fad42ce9-1f05-40de-892a-ad95ab89a3cc" />
+</Solution>
